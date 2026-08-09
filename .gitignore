@@ -1,0 +1,14 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.idea/
+.vscode/
+logs/*.log
+output/screenshots/*
+output/recordings/*
+models/*.pt
+!output/screenshots/.gitkeep
+!output/recordings/.gitkeep
+*.pt

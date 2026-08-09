@@ -1,0 +1,6 @@
+-r requirements.txt
+# Optional gesture control:
+mediapipe
+# Optional voice control:
+SpeechRecognition
+PyAudio
